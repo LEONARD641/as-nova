@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AS NOVA – Football Club | Site officiel</title>
+  <meta name="description" content="Site officiel de l'AS NOVA, club de football fictif : équipes, matchs, résultats, actualités et partenaires.">
+  <meta name="theme-color" content="#07090b">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="logo" viewBox="0 0 64 64">
+    <path d="M32 3 57 12v21c0 15-10 25-25 29C17 58 7 48 7 33V12z" fill="none" stroke="currentColor" stroke-width="3"/>
+    <path d="M20 44V20l24 24V20" fill="none" stroke="currentColor" stroke-width="5" stroke-linejoin="round"/>
+  </symbol>
+</svg>
+
+<header class="header" id="header">
+  <div class="container nav">
+    <a href="#accueil" class="brand" aria-label="AS NOVA – accueil">
+      <svg class="brand-logo"><use href="#logo"/></svg>
+      <span>AS <b>NOVA</b></span>
+    </a>
+    <nav class="menu" id="menu" aria-label="Navigation principale">
+      <a href="#club">Le club</a>
+      <a href="#equipes">Équipes</a>
+      <a href="#matchs">Matchs</a>
+      <a href="#actus">Actualités</a>
+      <a href="#partenaires">Partenaires</a>
+      <a href="#contact" class="btn btn-sm menu-cta">Contact</a>
+    </nav>
+    <button class="burger" id="burger" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main>
+<!-- HERO -->
+<section class="hero" id="accueil">
+  <div class="hero-bg" aria-hidden="true">
+    <div class="glow g1"></div><div class="glow g2"></div>
+    <svg class="pitch" viewBox="0 0 800 500" preserveAspectRatio="xMidYMid slice">
+      <g fill="none" stroke="currentColor" stroke-width="2">
+        <rect x="40" y="30" width="720" height="440"/>
+        <line x1="400" y1="30" x2="400" y2="470"/>
+        <circle cx="400" cy="250" r="70"/>
+        <rect x="40" y="140" width="110" height="220"/>
+        <rect x="650" y="140" width="110" height="220"/>
+      </g>
+    </svg>
+  </div>
+  <div class="container hero-inner">
+    <p class="eyebrow reveal">Saison 2026 / 2027 · Fondé en 1952</p>
+    <h1 class="reveal">Une ville.<br>Un maillot.<br><span class="neon">Une passion.</span></h1>
+    <p class="lead reveal">L'AS NOVA forme, rassemble et fait vibrer plus de 600 licenciés, des premiers pas des U7 jusqu'à l'équipe première en National 2.</p>
+    <div class="hero-actions reveal">
+      <a href="#matchs" class="btn">Voir les matchs</a>
+      <a href="#club" class="btn btn-ghost">Découvrir le club</a>
+    </div>
+    <div class="next-match reveal" aria-label="Prochain match">
+      <div class="nm-label">Prochain match</div>
+      <div class="nm-teams"><strong>AS NOVA</strong><span>vs</span><strong>FC Marenval</strong></div>
+      <div class="nm-info">Sam. 19 déc. · 18h00 · Stade Aurélien-Mazet</div>
+      <div class="countdown" id="countdown">
+        <div><b data-u="d">00</b><small>jours</small></div>
+        <div><b data-u="h">00</b><small>heures</small></div>
+        <div><b data-u="m">00</b><small>min</small></div>
+        <div><b data-u="s">00</b><small>sec</small></div>
+      </div>
+    </div>
+  </div>
+  <a href="#club" class="scroll-hint" aria-label="Défiler"><span></span></a>
+</section>
+
+<!-- CHIFFRES -->
+<section class="stats">
+  <div class="container stats-grid">
+    <div class="stat reveal"><b data-count="640">0</b><span>licenciés</span></div>
+    <div class="stat reveal"><b data-count="28">0</b><span>équipes</span></div>
+    <div class="stat reveal"><b data-count="74">0</b><span>ans d'histoire</span></div>
+    <div class="stat reveal"><b data-count="12">0</b><span>éducateurs diplômés</span></div>
+  </div>
+</section>
+
+<!-- CLUB -->
+<section class="section" id="club">
+  <div class="container split">
+    <div class="club-visual reveal">
+      <div class="club-card">
+        <svg class="big-logo"><use href="#logo"/></svg>
+        <span>Depuis 1952</span>
+      </div>
+      <div class="club-badge"><b>N2</b><small>Championnat actuel</small></div>
+    </div>
+    <div>
+      <p class="eyebrow reveal">Le club</p>
+      <h2 class="reveal">Ambition, formation et esprit de famille</h2>
+      <p class="reveal">Créée en 1952 par une poignée de passionnés du quartier de Novaville, l'AS NOVA est devenue l'un des clubs de référence de la région. Notre projet repose sur trois piliers : la formation des jeunes, la performance collective et l'ancrage local.</p>
+      <p class="reveal">Au Complexe sportif Aurélien-Mazet, nos équipes s'entraînent sur trois terrains dont un synthétique de dernière génération, dans un cadre pensé pour progresser et partager.</p>
+      <ul class="values">
+        <li class="reveal"><i>01</i><div><h3>Formation</h3><p>Un label jeunes et un parcours clair de l'école de foot à l'équipe première.</p></div></li>
+        <li class="reveal"><i>02</i><div><h3>Excellence</h3><p>Exigence, travail et ambition sportive à chaque niveau.</p></div></li>
+        <li class="reveal"><i>03</i><div><h3>Solidarité</h3><p>Un club ouvert à tous, engagé dans la vie de la cité.</p></div></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- EQUIPES -->
+<section class="section alt" id="equipes">
+  <div class="container">
+    <div class="section-head">
+      <p class="eyebrow reveal">Équipes & catégories</p>
+      <h2 class="reveal">Un parcours pour chaque joueur</h2>
+    </div>
+    <div class="filters reveal" role="tablist" aria-label="Filtrer les équipes">
+      <button class="chip active" data-filter="all">Toutes</button>
+      <button class="chip" data-filter="seniors">Seniors</button>
+      <button class="chip" data-filter="jeunes">Jeunes</button>
+      <button class="chip" data-filter="feminines">Féminines</button>
+    </div>
+    <div class="teams-grid" id="teams">
+      <article class="team reveal" data-cat="seniors"><span class="tag">Seniors</span><h3>Équipe première</h3><p>National 2 – Groupe B</p><div class="meta"><span>Coach : M. Lenoir</span><span>Mar · Jeu · Ven</span></div></article>
+      <article class="team reveal" data-cat="seniors"><span class="tag">Seniors</span><h3>Réserve</h3><p>Régional 1</p><div class="meta"><span>Coach : S. Barrault</span><span>Mar · Jeu</span></div></article>
+      <article class="team reveal" data-cat="feminines"><span class="tag">Féminines</span><h3>Seniors F</h3><p>Régional 1 féminin</p><div class="meta"><span>Coach : C. Valois</span><span>Mer · Ven</span></div></article>
+      <article class="team reveal" data-cat="jeunes"><span class="tag">Jeunes</span><h3>U19</h3><p>Championnat national U19</p><div class="meta"><span>Coach : A. Morel</span><span>Lun · Mer · Ven</span></div></article>
+      <article class="team reveal" data-cat="jeunes"><span class="tag">Jeunes</span><h3>U17</h3><p>Régional 1 U17</p><div class="meta"><span>Coach : H. Dumont</span><span>Mar · Jeu</span></div></article>
+      <article class="team reveal" data-cat="jeunes"><span class="tag">Jeunes</span><h3>U15</h3><p>Régional 2 U15</p><div class="meta"><span>Coach : L. Perrin</span><span>Mar · Jeu</span></div></article>
+      <article class="team reveal" data-cat="feminines"><span class="tag">Féminines</span><h3>U15 F</h3><p>Championnat départemental</p><div class="meta"><span>Coach : N. Roche</span><span>Mer · Sam</span></div></article>
+      <article class="team reveal" data-cat="jeunes"><span class="tag">Jeunes</span><h3>École de foot</h3><p>U7 à U13</p><div class="meta"><span>Resp. : J. Garnier</span><span>Mer · Sam</span></div></article>
+    </div>
+  </div>
+</section>
+
+<!-- MATCHS -->
+<section class="section" id="matchs">
+  <div class="container">
+    <div class="section-head">
+      <p class="eyebrow reveal">Calendrier</p>
+      <h2 class="reveal">Matchs & résultats</h2>
+    </div>
+    <div class="match-cols">
+      <div>
+        <h3 class="col-title reveal">Prochains matchs</h3>
+        <div class="match reveal">
+          <div class="date"><b>19</b><span>déc.</span></div>
+          <div class="mteams"><strong>AS NOVA</strong><em>vs</em><strong>FC Marenval</strong><small>National 2 · J15 · Domicile · 18h00</small></div>
+          <a href="#contact" class="ticket">Billetterie</a>
+        </div>
+        <div class="match reveal">
+          <div class="date"><b>10</b><span>jan.</span></div>
+          <div class="mteams"><strong>US Valbrune</strong><em>vs</em><strong>AS NOVA</strong><small>National 2 · J16 · Extérieur · 15h00</small></div>
+          <a href="#contact" class="ticket">Infos</a>
+        </div>
+        <div class="match reveal">
+          <div class="date"><b>17</b><span>jan.</span></div>
+          <div class="mteams"><strong>AS NOVA</strong><em>vs</em><strong>Olympique Castelmer</strong><small>National 2 · J17 · Domicile · 18h00</small></div>
+          <a href="#contact" class="ticket">Billetterie</a>
+        </div>
+        <div class="match reveal">
+          <div class="date"><b>24</b><span>jan.</span></div>
+          <div class="mteams"><strong>Coupe – 8e de finale</strong><em>:</em><strong>AS NOVA – SC Brivane</strong><small>Coupe régionale · Domicile · 15h00</small></div>
+          <a href="#contact" class="ticket">Billetterie</a>
+        </div>
+      </div>
+      <div>
+        <h3 class="col-title reveal">Derniers résultats</h3>
+        <div class="result reveal win"><span class="badge">V</span><div><strong>AS NOVA</strong><em>3 – 1</em><strong>RC Lormont-Sud</strong></div><small>J14 · 5 déc.</small></div>
+        <div class="result reveal win"><span class="badge">V</span><div><strong>FC Aubrac</strong><em>0 – 2</em><strong>AS NOVA</strong></div><small>J13 · 28 nov.</small></div>
+        <div class="result reveal draw"><span class="badge">N</span><div><strong>AS NOVA</strong><em>1 – 1</em><strong>Étoile de Sarlane</strong></div><small>J12 · 21 nov.</small></div>
+        <div class="result reveal loss"><span class="badge">D</span><div><strong>AS Tourvel</strong><em>2 – 1</em><strong>AS NOVA</strong></div><small>J11 · 14 nov.</small></div>
+        <div class="result reveal win"><span class="badge">V</span><div><strong>AS NOVA</strong><em>4 – 0</em><strong>JS Pontalier</strong></div><small>J10 · 7 nov.</small></div>
+        <div class="standing reveal"><span>Classement actuel</span><b>3<sup>e</sup></b><small>28 pts · 14 matchs</small></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ACTUS -->
+<section class="section alt" id="actus">
+  <div class="container">
+    <div class="section-head">
+      <p class="eyebrow reveal">Actualités</p>
+      <h2 class="reveal">La vie du club</h2>
+    </div>
+    <div class="news-grid">
+      <article class="news featured reveal">
+        <div class="thumb t1"><span class="tag">Équipe première</span></div>
+        <div class="body"><time>5 décembre 2026</time><h3>Victoire 3-1 face à Lormont-Sud : Nova s'installe dans le top 3</h3><p>Portés par un doublé de Karim Delorme, les Vert et Noir signent leur quatrième succès d'affilée devant plus de 1 800 supporters.</p><a href="#" class="more">Lire l'article →</a></div>
+      </article>
+      <article class="news reveal">
+        <div class="thumb t2"><span class="tag">Formation</span></div>
+        <div class="body"><time>1 décembre 2026</time><h3>Les U19 qualifiés pour la phase finale</h3><p>Un parcours remarquable pour la génération 2008.</p><a href="#" class="more">Lire →</a></div>
+      </article>
+      <article class="news reveal">
+        <div class="thumb t3"><span class="tag">Club</span></div>
+        <div class="body"><time>24 novembre 2026</time><h3>Nouveau terrain synthétique : inauguration en janvier</h3><p>Un investissement de 1,2 M€ pour nos équipes.</p><a href="#" class="more">Lire →</a></div>
+      </article>
+      <article class="news reveal">
+        <div class="thumb t4"><span class="tag">Événement</span></div>
+        <div class="body"><time>15 novembre 2026</time><h3>Stage de Noël : inscriptions ouvertes</h3><p>Du 21 au 23 décembre, pour les 8–14 ans.</p><a href="#" class="more">Lire →</a></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- PARTENAIRES -->
+<section class="section" id="partenaires">
+  <div class="container">
+    <div class="section-head center">
+      <p class="eyebrow reveal">Partenaires & sponsors</p>
+      <h2 class="reveal">Ils font vivre le club</h2>
+    </div>
+    <div class="sponsors reveal">
+      <div class="sponsor main"><small>Partenaire principal</small><b>VERTEX BANK</b></div>
+      <div class="sponsor main"><small>Équipementier</small><b>KINETIX</b></div>
+      <div class="sponsor main"><small>Partenaire maillot</small><b>AURELIA ÉNERGIE</b></div>
+    </div>
+    <div class="sponsors small reveal">
+      <div class="sponsor">Brasserie du Port</div>
+      <div class="sponsor">Mazet Immobilier</div>
+      <div class="sponsor">NovaTech</div>
+      <div class="sponsor">Garage Lemaire</div>
+      <div class="sponsor">Pharmacie Centrale</div>
+      <div class="sponsor">Ville de Novaville</div>
+      <div class="sponsor">Hexa Construction</div>
+      <div class="sponsor">Optique Vision+</div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="section alt" id="contact">
+  <div class="container contact">
+    <div>
+      <p class="eyebrow reveal">Contact</p>
+      <h2 class="reveal">Rejoignez l'aventure</h2>
+      <p class="reveal">Inscription, partenariat, billetterie ou simple question : notre équipe vous répond sous 48 h.</p>
+      <ul class="infos reveal">
+        <li><b>Adresse</b>Complexe sportif Aurélien-Mazet<br>12 avenue des Platanes, 00000 Novaville</li>
+        <li><b>Téléphone</b>01 00 00 00 00</li>
+        <li><b>E-mail</b>contact@asnova-demo.fr</li>
+        <li><b>Permanence</b>Lun–Ven 14h–19h · Sam 9h–12h</li>
+      </ul>
+    </div>
+    <form class="form reveal" id="form" novalidate>
+      <div class="field"><label for="name">Nom complet</label><input id="name" name="name" type="text" required autocomplete="name"><small class="err"></small></div>
+      <div class="field"><label for="email">E-mail</label><input id="email" name="email" type="email" required autocomplete="email"><small class="err"></small></div>
+      <div class="field"><label for="subject">Sujet</label>
+        <select id="subject" name="subject"><option>Inscription</option><option>Partenariat</option><option>Billetterie</option><option>Autre</option></select></div>
+      <div class="field"><label for="message">Message</label><textarea id="message" name="message" rows="5" required></textarea><small class="err"></small></div>
+      <button type="submit" class="btn">Envoyer le message</button>
+      <p class="success" id="success" role="status" hidden>Merci ! Votre message a bien été envoyé (démonstration).</p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="footer">
+  <div class="container foot">
+    <a href="#accueil" class="brand"><svg class="brand-logo"><use href="#logo"/></svg><span>AS <b>NOVA</b></span></a>
+    <p>© 2026 AS NOVA – Site de démonstration. Club, personnes et partenaires fictifs.</p>
+    <div class="socials"><a href="#">Instagram</a><a href="#">Facebook</a><a href="#">YouTube</a></div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
